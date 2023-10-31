@@ -28,3 +28,31 @@ Dit is geweldig! Je krijgt in Cosmic een hele handige sidebar waarmee je makkeli
 
 ![image](https://github.com/r20222/choices-choices-justify-your-tech-stack/assets/101579892/492a10d6-2f6e-492b-add2-42eb43e95a2f)
 
+
+# Vue functies
+
+* Data-binding
+
+Dankzij data binding in Vue worden gegevens automatisch bijgewerkt en weergegeven.
+
+* Componenten
+
+Het aanmaken van een component en het weergeven ervan is eenvoudig.
+
+* <style scoped>
+
+Hiermee kan je CSS style bijvoorbeeld alleen laten toepassen op een specifiek component.
+
+# Vue gemak
+
+Wat ik fijn vind aan Vue is dat er veel over te vinden is en dat het vrij eenvoudig is om met Vue te starten als beginner.
+
+# Vue Helderheid
+
+De combinatie van Vue en Cosmic is super! Het is vrij helder om de data in je project te fetchen uit de cosmic CMS.
+
+# Vue betrouwbaarheid
+
+Volgens mij heeft Vue een actieve community en zijn er regelmatig updates, Je hebt nu bijvoorbeeld Vue 3.
+
+Wat jammer is, is dat je met Vue niet echt een progressive enhanced website kan maken omdat als de javascript het niet doet, dat de hele webpagina weg is.
