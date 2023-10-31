@@ -13,7 +13,7 @@ Het dashboard van de Ocean Cleanup is bedoeld voor iedereen die over de Ocean Cl
 
 De performance van het Dashboard is niet goed. Dit heeft denk ik onder andere de volgende oorzaken:
 
-* Het vele gebruik van JavaScript
+* Het vele gebruik van JavaScript (door Vue)
 * Het gebruik van externe JavaScript Libraries zoals MapBox en ChartJS
 
 ### Accessibility
@@ -25,3 +25,8 @@ De accessibility zou verbeterd kunnen worden. Ik ben erachter gekomen dat het vo
 * MapBox voegt automatisch HTML code toe die niet goed omgaat met aria role:
 ![image](https://github.com/r20222/choices-choices-justify-your-tech-stack/assets/101579892/398a0cab-8f7e-431f-83d3-5a32e1191d4a)
 
+## Vue & JavaScript Disabled
+
+Tot mijn schrik verdwijnt de hele pagina als JavaScript uit staat. Dus gebruikers die JavaScript uit hebben staan zullen de website niet kunnen gebruiken.
+
+![image](https://github.com/r20222/choices-choices-justify-your-tech-stack/assets/101579892/61ef3ed6-8c0e-432a-9623-2cfd7f360e74)
